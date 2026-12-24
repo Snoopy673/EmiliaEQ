@@ -3,6 +3,11 @@
 Equalizador de áudio Android. Os arquivos publicados em `main` são gerados a
 partir do código-fonte incluído em `EmiliaEQ.zip`.
 
+A versão 6.13.0 inclui o ajuste opcional “Grave + clareza”, ativo somente quando
+o Bass Boost também está ligado, além de explicações dos efeitos na interface.
+O resultado depende do dispositivo e dos fones; não promete reproduzir o som de
+uma marca ou caixa específica.
+
 ## Download e verificação
 
 Baixe `EmiliaEQ.apk`, `EmiliaEQ.apk.sha256`, `EmiliaEQ-signing-cert.pem` e
