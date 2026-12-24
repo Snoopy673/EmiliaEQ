@@ -4,8 +4,28 @@ Equalizador de áudio Android. O código-fonte está em `EmiliaEQ.zip`; o GitHub
 Actions compila e publica um APK debug automaticamente, sem GitHub Secrets ou
 chave privada no repositório.
 
-A versão 6.14.0 inclui o modo “Grave + clareza”, explicações dos efeitos e uma
-abertura animada com a logo.
+A versão 6.15.0 organiza os controles em abas e inclui perfis de grave,
+presets adicionais, Sleep Mode com temporizador, ajuste numérico pelos ícones
+de lápis, Smart EQ baseado nos metadados disponíveis, perfis por categoria de
+saída e agendamento de preset.
+
+## Recursos de áudio
+
+Sleep Mode oferece temporizadores de 15, 30, 45, 60 ou 120 minutos, equalização
+suave, Night Mode e tentativa de pausar a mídia ao terminar. Fade In/Fade Out
+alteram o volume global de mídia do Android e podem afetar outros aplicativos;
+o volume é restaurado ao cancelar ou concluir o modo.
+
+Smart EQ só reconhece gêneros fornecidos pelo aplicativo de música nos
+metadados. Perfis de dispositivo usam categorias de saídas conectadas
+(alto-falante, fone ou Bluetooth), que não garantem a identificação da rota de
+reprodução ativa. O temporizador do Sleep Mode e o agendamento de preset são
+aproximados e não sobrevivem à reinicialização.
+
+Bass Limiter e Smart Volume dependem do `DynamicsProcessing` disponível a
+partir do Android 9 e do suporte do aparelho. Outros efeitos também variam por
+fabricante e aplicativo; o app não analisa áudio em tempo real nem garante
+controle sobre todo o áudio do sistema.
 
 ## Download e verificação
 
